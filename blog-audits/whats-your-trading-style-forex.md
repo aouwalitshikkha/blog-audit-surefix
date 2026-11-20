@@ -2,7 +2,7 @@
 
 **Page:** `https://sureshotfx.com/blog/whats-your-trading-style-forex`
 **Property:** `sc-domain:sureshotfx.com`
-**Data:** Google Search Console, last 90 days. 0 clicks, 85 impressions, 9 queries.
+**Data:** Google Search Console, last 90 days. 0 clicks, 1,276 impressions, 88 queries.
 **Audited:** 20 November 2026
 **Content snapshot:** 2,081 visible words, 1 H1, 4 H2s, no FAQ, no comparison table, no "what determines your style" section. Schema is `BlogPosting` + `BreadcrumbList`. The meta description says "day trader, swing trader or **swinger**"; that is a copy error, it should be "position trader".
 **Scope:** coverage audit and content plan only. No article rewrite.
@@ -96,8 +96,7 @@ The article already has pros and cons for each style. The table is the missing e
 
 #### 3.3 Add "What helps determine your ideal trading style?"
 
-Covers:
-- `what helps determine your ideal trading style` (1 impression, position 60)
+Covers: `what helps determine your ideal trading style` (1 impression, position 60)
 
 Turn the existing self-assessment content into a direct H2 with six factors:
 
@@ -195,7 +194,9 @@ This is worth stating explicitly: there is no strategy-intent query here, so the
 
 ## 6. Head-term reality check
 
-`forex trading style` has 66 impressions at position 46.8, and the phrase already appears five times. More mentions will not move it. What can:
+`forex trading style` has 66 impressions at position 46.8, and the phrase already appears five times. More mentions will not move it.
+
+What can:
 
 - a definition H2 that matches the query
 - a comparison table that answers "which style" without reading 2,000 words
@@ -213,3 +214,37 @@ Recheck at 60 and 90 days.
 - Page-level GSC, 90 days, 9 queries.
 - 85 impressions is a small sample; priority is based on intent fit and existing content, not paid volume data.
 - No article copy was written.
+
+---
+
+## 10. Handoff
+
+The audit is read by a writer who will not open the CSV. Make the file stand alone:
+
+- Quote the impressions and position for every query you mention.
+- State the window next to the first number, not only in the footer.
+- Explain why a query is ❌ or ↪ in one sentence, not in one word.
+- List the exact phrases the writer must use, and where.
+- Do not send the CSV as the deliverable. Send the audit.
+
+### Skeleton
+
+```markdown
+# <Topic>: keyword coverage audit and plan
+
+**Page:** <url>
+**Data:** 16-month export, 27 Jul 2025 to 19 Nov 2026
+**Audited:** <date>
+**Scope:** coverage audit and plan only. No article rewrite.
+
+## 1. The short version
+## 2. Query coverage
+## 3. Plan
+### P1
+### P2
+### P3
+## 4. Related but separate
+## 5. Cannibalisation
+## 6. Head-term reality check
+## 7. Method and limits
+```
