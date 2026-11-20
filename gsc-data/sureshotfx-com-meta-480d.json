@@ -1,0 +1,17 @@
+{
+  "property": "sc-domain:sureshotfx.com",
+  "start_date": "2025-07-27",
+  "end_date": "2026-11-19",
+  "days": 480,
+  "generated_at": "2026-11-20T20:59:15",
+  "query_page_rows": 86928,
+  "unique_queries": 47074,
+  "unique_pages": 605,
+  "total_clicks": 76821,
+  "total_impressions": 5420172,
+  "files": {
+    "query_page": "sureshotfx-com-query-page-480d.csv",
+    "queries": "sureshotfx-com-queries-480d.csv",
+    "pages": "sureshotfx-com-pages-480d.csv"
+  }
+}
