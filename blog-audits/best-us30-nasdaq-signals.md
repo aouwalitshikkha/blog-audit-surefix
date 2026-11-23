@@ -15,6 +15,8 @@ This is a **demand page, not a brand page**. 97.8 percent of its 16-month impres
 
 The rankings are already good. `nasdaq signals telegram` sits at 5.3 over the last 90 days, `us30 signals telegram` at 4.9, and `best us30 signals telegram` at 2.6. The leak is the click-through rate: 1,558 impressions at position 5.3 produced 32 clicks, which is 2.05 percent. A 5 percent CTR on the same impressions would be 78 clicks. The title and snippet are not earning the rank.
 
+Intent explains why. 98.1 percent of 90-day impressions are commercial investigation, so the searcher is deciding which channel to join, and the article answers with ten educational H2s before the first recommendation. Section 2 maps this per query.
+
 The second gap is phrase order. Google's demand is the contiguous pattern `[index] signals telegram`. The title and H1 fuse the two indices as "US30 Nasdaq Signals Telegram", which captures `nasdaq signals telegram` (5 occurrences) but leaves `us30 signals telegram` at **zero occurrences**, along with `best us30 signals telegram`, `nasdaq telegram`, `nasdaq telegram signals` and `nasdaq telegram group`. Those five exact phrases carry about 11,000 impressions in the 16-month file.
 
 Third, the old URL still holds the history: `https://sureshotfx.com/best-us30-nasdaq-signals/` accounts for 34,384 of the 42,496 impressions, while the live `/blog/` URL holds 8,112. Of the 33 queries with rows on both URLs, 29 rank worse on the live URL, by a median of 4.6 positions. That is redirect recovery, not a content problem, and it should be checked separately.
@@ -41,75 +43,98 @@ Legend:
 | ↪ | Related, but another page should own it |
 | n/a | Brand, technical or noise |
 
+Intent column:
+
+| Code | Intent | What the searcher wants |
+|---|---|---|
+| CI | Commercial investigation | Comparing channels before choosing one to join |
+| T | Transactional | Signals now: free, today, a link |
+| I | Informational | What the index is, how it works, how it compares |
+| N | Navigational | A named channel, brand or handle |
+| X | None | Noise, typo, technical query |
+
+No query in the 90-day report carries informational intent. That is not a gap in the page, it is the shape of the topic: nobody searches "nasdaq signals telegram" to learn what Nasdaq is.
+
 All figures are the last 90 days. Where a query has dropped out of the 90-day report but still has 16-month demand, the 16-month impressions are in the action column.
 
-| Query | Impr. | Pos | Status | Gap / action |
-|---|---|---|---|---|
-| nasdaq signals telegram | 1,558 | 5.3 | ✅ | Present 5 times, 32 clicks, 2.05% CTR. Rank is fine; snippet is the problem |
-| best nasdaq signals telegram | 485 | 5.9 | 🟡 | "Best ... Telegram channel" H2 exists but never in this word order |
-| us30 signals telegram | 478 | 4.9 | ❌ | Zero occurrences; add an H2 in this exact order |
-| nasdaq telegram signals | 396 | 5.5 | ❌ | Zero occurrences; "telegram" never follows "nasdaq" |
-| us30 trading signals telegram | 197 | 6.4 | ❌ | "us30 trading signals" appears once, and not with Telegram |
-| nasdaq telegram | 182 | 5.1 | ❌ | Zero occurrences; the page always puts "signals" between the two words |
-| nasdaq trading signals telegram | 172 | 6.6 | ❌ | "nasdaq trading signals" appears zero times |
-| best us30 signals telegram | 152 | 2.6 | ❌ | Zero occurrences; position 2.6 with 7 clicks means the snippet is losing clicks at the top |
-| best nasdaq signals | 55 | 13.1 | 🟡 | Phrase missing; same "best" fix as the H2 above |
-| us30 signals | 58 | 10.2 | ✅ | Present 14 times; keep |
-| nasdaq signals | 19 | 36.5 | ✅ | Present 12 times. The live URL sits at 36.5 here and averaged 41.2 across 16 months, against 8.5 on the old URL. Redirect recovery, not wording |
-| nasdaq trading signals | 12 | 40.3 | ❌ | Zero occurrences; add to the same "nasdaq trading signals telegram" H2 |
-| telegram nasdaq | 11 | 12.4 | ❌ | Word order missing; one line in the intro covers it |
-| nq signals telegram | 19 | 9.8 | 🟡 | NQ is never named; add it once as the futures ticker |
-| nasdaq gold signals telegram | 27 | 8.9 | ↪ | Gold signals belong to `/blog/gold-signals-telegram`; one cross-link line |
-| nasdaq telegram group | 22 | 7.6 | ❌ | "Telegram group" appears zero times on the page |
-| nas100 signals telegram | 22 | 10.2 | ✅ | Present 2 times; keep |
-| us30 signals today | 8 | 6.0 | ❌ | The only "today" on the page is in the conclusion, not a freshness claim about signals |
-| us30 trading signals | 11 | 26.2 | ❌ | Partial phrase only; folded into the US30 H2 |
-| dow jones signals telegram | 4 | 10.2 | 🟡 | "Dow Jones" is named three times, never next to signals or Telegram |
-| telegram team nasdaq | 2 | 16.0 | n/a | Looks like a channel-name search, not an article query (606 impressions over 16 months, 1 click) |
-| us stock market signals telegram | 85 | 13.7 | ↪ | Broader than index signals; new article "US Stock Market Signals Telegram" |
-| us stock market signals telegram stocksignalspk | 41 | 6.3 | n/a | Competitor brand appended to the query |
-| us stock signals telegram | 10 | 8.4 | ↪ | Same new article as above |
-| us stock market telegram channel | 8 | 38.6 | ↪ | Same new article as above |
-| us30 signals south africa group | 3 | 28.0 | ↪ | Geo intent (338 impressions over 16 months); regional article, not a section here |
-| volatility 75 index signals telegram | 1 | 26.0 | ↪ | Owned by `/blog/free-indices-signals-telegram-channel` |
-| stock market signals telegram | 2 | 54.5 | ↪ | Same US stock article |
-| stock trading signals telegram | 1 | 14.0 | n/a | Generic signals query, no index intent |
-| telegram stock signals | 1 | 18.0 | n/a | Generic |
-| telegram stock market signals | 1 | 17.0 | n/a | Generic |
-| free stock signals telegram | 1 | 17.0 | n/a | Generic, and no stock-signal product exists |
-| free nasdaq signals | 1 | 35.0 | 🟡 | "Free" is used for the channel but never paired with "nasdaq signals" |
-| best us30 signals | 1 | 20.0 | 🟡 | Same "best" fix |
-| trading signals for nasdaq/nyse/dow jones | 2 | 57.0 | 🟡 | Three-exchange framing missing; one line is enough |
-| +30 telegram | 2 | 35.5 | n/a | Typo variant |
-| telegram +30 | 1 | 26.0 | n/a | Typo variant |
-| more designs | 1 | 3.0 | n/a | Noise |
-| can you tell me who | 1 | 2.0 | n/a | Noise |
-| list good ones | 1 | 3.0 | n/a | Noise, no subject |
-| nasdaq tr telegram | 3 | 10.0 | n/a | Turkish |
-| sl vip telegram | 1 | 80.0 | n/a | Noise |
-| site:sureshotfx.com | 18 | 56.9 | n/a | Technical |
-| nasdaq signal | 1 | 5.0 | ✅ | Singular form present 12 times; keep |
+| Query | Impr. | Pos | Intent | Status | Gap / action |
+|---|---|---|---|---|---|
+| nasdaq signals telegram | 1,558 | 5.3 | CI | ✅ | Present 5 times, 32 clicks, 2.05% CTR. Rank is fine; snippet is the problem |
+| best nasdaq signals telegram | 485 | 5.9 | CI | 🟡 | "Best ... Telegram channel" H2 exists but never in this word order |
+| us30 signals telegram | 478 | 4.9 | CI | ❌ | Zero occurrences; add an H2 in this exact order |
+| nasdaq telegram signals | 396 | 5.5 | CI | ❌ | Zero occurrences; "telegram" never follows "nasdaq" |
+| us30 trading signals telegram | 197 | 6.4 | CI | ❌ | "us30 trading signals" appears once, and not with Telegram |
+| nasdaq telegram | 182 | 5.1 | CI | ❌ | Zero occurrences; the page always puts "signals" between the two words |
+| nasdaq trading signals telegram | 172 | 6.6 | CI | ❌ | "nasdaq trading signals" appears zero times |
+| best us30 signals telegram | 152 | 2.6 | CI | ❌ | Zero occurrences; position 2.6 with 7 clicks means the snippet is losing clicks at the top |
+| best nasdaq signals | 55 | 13.1 | CI | 🟡 | Phrase missing; same "best" fix as the H2 above |
+| us30 signals | 58 | 10.2 | CI | ✅ | Present 14 times; keep |
+| nasdaq signals | 19 | 36.5 | CI | ✅ | Present 12 times. The live URL sits at 36.5 here and averaged 41.2 across 16 months, against 8.5 on the old URL. Redirect recovery, not wording |
+| nasdaq trading signals | 12 | 40.3 | CI | ❌ | Zero occurrences; add to the same "nasdaq trading signals telegram" H2 |
+| telegram nasdaq | 11 | 12.4 | CI | ❌ | Word order missing; one line in the intro covers it |
+| nq signals telegram | 19 | 9.8 | CI | 🟡 | NQ is never named; add it once as the futures ticker |
+| nasdaq gold signals telegram | 27 | 8.9 | CI | ↪ | Gold signals belong to `/blog/gold-signals-telegram`; one cross-link line |
+| nasdaq telegram group | 22 | 7.6 | CI | ❌ | "Telegram group" appears zero times on the page |
+| nas100 signals telegram | 22 | 10.2 | CI | ✅ | Present 2 times; keep |
+| us30 signals today | 8 | 6.0 | T | ❌ | The only "today" on the page is in the conclusion, not a freshness claim about signals |
+| us30 trading signals | 11 | 26.2 | CI | ❌ | Partial phrase only; folded into the US30 H2 |
+| dow jones signals telegram | 4 | 10.2 | CI | 🟡 | "Dow Jones" is named three times, never next to signals or Telegram |
+| telegram team nasdaq | 2 | 16.0 | N | n/a | Looks like a channel-name search, not an article query (606 impressions over 16 months, 1 click) |
+| us stock market signals telegram | 85 | 13.7 | CI | ↪ | Broader than index signals; new article "US Stock Market Signals Telegram" |
+| us stock market signals telegram stocksignalspk | 41 | 6.3 | N | n/a | Competitor brand appended to the query |
+| us stock signals telegram | 10 | 8.4 | CI | ↪ | Same new article as above |
+| us stock market telegram channel | 8 | 38.6 | CI | ↪ | Same new article as above |
+| us30 signals south africa group | 3 | 28.0 | CI | ↪ | Geo intent (338 impressions over 16 months); regional article, not a section here |
+| volatility 75 index signals telegram | 1 | 26.0 | CI | ↪ | Owned by `/blog/free-indices-signals-telegram-channel` |
+| stock market signals telegram | 2 | 54.5 | CI | ↪ | Same US stock article |
+| stock trading signals telegram | 1 | 14.0 | CI | n/a | Generic signals query, no index intent |
+| telegram stock signals | 1 | 18.0 | CI | n/a | Generic |
+| telegram stock market signals | 1 | 17.0 | CI | n/a | Generic |
+| free stock signals telegram | 1 | 17.0 | T | n/a | Generic, and no stock-signal product exists |
+| free nasdaq signals | 1 | 35.0 | T | 🟡 | "Free" is used for the channel but never paired with "nasdaq signals" |
+| best us30 signals | 1 | 20.0 | CI | 🟡 | Same "best" fix |
+| trading signals for nasdaq/nyse/dow jones | 2 | 57.0 | CI | 🟡 | Three-exchange framing missing; one line is enough |
+| +30 telegram | 2 | 35.5 | X | n/a | Typo variant |
+| telegram +30 | 1 | 26.0 | X | n/a | Typo variant |
+| more designs | 1 | 3.0 | X | n/a | Noise |
+| can you tell me who | 1 | 2.0 | X | n/a | Noise |
+| list good ones | 1 | 3.0 | X | n/a | Noise, no subject |
+| nasdaq tr telegram | 3 | 10.0 | CI | n/a | Turkish |
+| sl vip telegram | 1 | 80.0 | X | n/a | Noise |
+| site:sureshotfx.com | 18 | 56.9 | X | n/a | Technical |
+| nasdaq signal | 1 | 5.0 | CI | ✅ | Singular form present 12 times; keep |
+
+### Intent map
+
+Two numbers describe the page. 32 of 44 queries, 3,999 of 4,077 90-day impressions (98.1 percent), are commercial investigation: the searcher is choosing a channel to join. Transactional intent is only 3 queries and 10 impressions now, but roughly 1,500 impressions across the free, today and now variants in the 16-month file, all of it decayed (see the next table). Informational intent is zero rows, and navigational intent is 2 queries and 43 impressions.
+
+The article does not match that mix. Ten of its thirteen H2s are educational: what the signals are, NAS100 versus US30, why Telegram, how to spot scams, how to use signals, risk management, best practices. The first channel comparison is H2 5 and the SureShotFX recommendation is H2 6. A searcher at position 5.3 who wants to decide where to join has to scroll past the educational half of the page first, and the snippet does not promise a recommendation either. That combination explains why a position 5.3 query converts at 2.05 percent.
+
+Two consequences for the plan:
+
+- The new H2s in 3.2, 3.3 and 3.4 must open with a recommendation, not a definition. The definition can follow in the same section.
+- The title in 3.1 must promise a decision (free, daily, checkable), because that is the intent behind 98 percent of the demand.
 
 ### Demand that has left this page
 
 These queries carried real volume in the 16-month file and no longer appear in the 90-day report. They are listed with 16-month impressions because that is the only source for them.
 
-| Query | 16-mo impr. | 16-mo clicks | Read |
-|---|---|---|---|
-| us30 signal | 796 | 10 | Singular variant, no 90-day row |
-| indices signals telegram | 577 | 8 | Intent moved to `/blog/free-indices-signals-telegram-channel`, which now ranks 5.9 for "indices trading signals telegram" |
-| us 30 signals | 367 | 7 | Spaced spelling, never used on the page |
-| us30 signals telegram free | 273 | 15 | Free intent lost; strongest conversion in the dropped set |
-| us30 trading signal | 208 | 1 | Singular variant |
-| nasdaq 100 signals telegram | 206 | 7 | "Nasdaq 100" appears once, in the comparison table only |
-| us30 free signals telegram | 187 | 11 | Free intent lost |
-| nasdaq signals free | 167 | 2 | Free intent lost |
-| us30 trading signals today | 149 | 0 | Freshness intent |
-| nasdaq 100 free signals telegram | 125 | 7 | Spelling plus free |
-| free us30 signals | 100 | 4 | Present once; too thin to hold |
-| free nasdaq signals telegram | 63 | 2 | Free intent lost |
+| Query | 16-mo impr. | 16-mo clicks | Intent | Read |
+|---|---|---|---|---|
+| us30 signal | 796 | 10 | CI | Singular variant, no 90-day row |
+| indices signals telegram | 577 | 8 | CI | Intent moved to `/blog/free-indices-signals-telegram-channel`, which now ranks 5.9 for "indices trading signals telegram" |
+| us 30 signals | 367 | 7 | CI | Spaced spelling, never used on the page |
+| us30 signals telegram free | 273 | 15 | T | Free intent lost; strongest conversion in the dropped set |
+| us30 trading signal | 208 | 1 | CI | Singular variant |
+| nasdaq 100 signals telegram | 206 | 7 | CI | "Nasdaq 100" appears once, in the comparison table only |
+| us30 free signals telegram | 187 | 11 | T | Free intent lost |
+| nasdaq signals free | 167 | 2 | T | Free intent lost |
+| us30 trading signals today | 149 | 0 | T | Freshness intent |
+| nasdaq 100 free signals telegram | 125 | 7 | T | Spelling plus free |
+| free us30 signals | 100 | 4 | T | Present once; too thin to hold |
+| free nasdaq signals telegram | 63 | 2 | T | Free intent lost |
 
-Roughly two thirds of the 4,642 impressions in this block is free-intent, singular-variant or spelled-out wording that the page does not support.
+Roughly two thirds of the 4,642 impressions in this block comes from wording the page does not support. The sharper number is intent: seven of these twelve rows are transactional, and they carry 1,064 impressions, all of which have stopped appearing in the current window.
 
 ---
 
@@ -136,6 +161,7 @@ Rules for the rewrite:
 
 - Keep `Nasdaq Signals Telegram` contiguous and early.
 - Keep `US30` in the same title even though it breaks the `us30 signals telegram` order. The H2 in 3.2 covers that phrase.
+- Promise a decision, because 98.1 percent of impressions are commercial investigation. The searcher wants to know which channel to use, not what US30 means.
 - Do not add a win rate or accuracy figure to the title. The page already claims 75 to 85 percent in body copy, which is a business claim and should not be pushed into the snippet as an advertisement.
 
 #### 3.2 Add a "US30 Signals Telegram" H2
@@ -245,6 +271,12 @@ Add one line under the free-channel H2 stating when signals are published (durin
 
 The comparison table and the green-flags checklist are the two natural link points. Do not add a link block in the conclusion only, which is what the page does today.
 
+#### 3.10 Shorten the path to a recommendation
+
+Intent is 98.1 percent commercial investigation, and the first recommendation sits at H2 6 of 13. Add a two-sentence verdict directly under the H1, before the first H2: which channel, whether it is free, and the one thing a reader can check. About 40 words.
+
+Do not restructure the article. The educational H2s hold the existing phrase coverage, the internal links and the FAQ ground, and deleting them would trade a CTR problem for a ranking problem. The verdict box is additive.
+
 ---
 
 ### P3: polish
@@ -313,5 +345,6 @@ Track after the revision: recheck at 30 and 60 days. Judge the first change on C
 - Cross-check data is the frozen 16-month export, 27 Jul 2025 to 19 Nov 2026: 793 clicks, 42,496 impressions, 320 queries, 298 of them non-brand.
 - The 90-day window shows 4,077 impressions against 8,112 for the live URL across 16 months. The frozen file has no dates, so this is a share of the window and not a trend.
 - Queries with no live-URL row are reported with 16-month impressions only, and no position. The old URL's positions are labelled pre-redirect history and are never quoted as current.
+- Intent was assigned per query from the job the query implies, not from single words: `best`, `channel` and `group` read as commercial investigation, `free`, `today` and `now` as transactional, a bare brand or handle as navigational. No query was classed as informational because none asks what an index is.
 - No article copy was written.
 - The page has no country, device or SERP feature data in either source, so the CTR diagnosis cannot separate a weak snippet from a SERP layout that favours Telegram listings.
