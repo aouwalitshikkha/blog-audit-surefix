@@ -4,8 +4,8 @@
 **Redirecting:** https://sureshotfx.com/forex-signals-performance → 301 to /live-signals (page removed)
 **Primary keyword:** live forex signals
 **Secondary keywords:** free forex signals, live gold signals, xauusd live signals, forex signals live buy/sell, live indices signals
-**Meta title:** Live Forex Signals: Free Forex, Gold and Indices Alerts
-**Meta description:** Free live forex signals with entry, stop loss and take profit, covering major pairs, gold and indices during market hours.
+**Meta title:** Live Forex Signals and Performance | SureShotFX
+**Meta description:** Free live forex signals with entry, stop loss and take profit, plus a published performance record covering forex, gold and indices.
 **H1:** Live Forex Signals
 
 ---
@@ -27,6 +27,34 @@ Signals cover major pairs, gold and indices, with occasional oil or crypto setup
 The feed updates during market hours and shows the pair, direction, entry, stop loss and take profit. Filter by market to see forex, gold or indices, and open any row for the full signal note and pip value.
 
 [MODULE: live signal feed, existing component. Keep the All / Forex / Gold / Indices tabs and the "Calculate pip" link on every row.]
+
+---
+
+## Forex Signals Performance
+
+Results are recorded in pips from the published entry to the closing level. Free and paid signals sit in the same table, so you can compare the service you are on with the one you are considering.
+
+[MODULE: Free signal / Paid signal toggle, then the results table. Columns: Date, Pair, Order, Entry, SL | TP, Profit, Proof. Rows render from the same signal API as the feed.]
+
+Sample rows for design and QA:
+
+| Date | Pair | Order | Entry | SL | TP | Profit |
+|---|---|---|---|---|---|---|
+| 25 Nov 26 | XAUUSD | Sell | 3548.82 | 3558.82 | 3528.82 | +55 |
+| 25 Nov 26 | CADJPY | Buy | 111.59 | 111.09 | 112.59 | +18 |
+| 24 Nov 26 | NAS100 | Sell | 26453.2 | 26563.2 | 26153.2 | 0 |
+| 24 Nov 26 | GBPNZD | Sell | 2.3935 | 2.3985 | 2.3835 | +34 |
+| 24 Nov 26 | US30 | Buy | 50000 | 49890 | 50300 | 0 |
+| 23 Nov 26 | USOIL | Sell | 84.04 | 85.14 | 81.04 | +60 |
+| 23 Nov 26 | GBPJPY | Buy | 208.27 | 207.77 | 209.27 | +55 |
+
+Each row keeps a Live Proof link. Open trades stay in the table until they hit a stop or a target, so nothing disappears mid-trade.
+
+### What the record shows
+
+- **Free and paid in one record.** Both plans are measured the same way, so the free feed is a real sample rather than a demo.
+- **Analysis behind every alert.** Each signal comes with the levels and the reason, plus market notes that explain the session context.
+- **Support that explains the setup.** If a level or a stop does not make sense, the team walks you through it before you take the trade.
 
 ---
 
@@ -166,9 +194,9 @@ The fastest way to judge the service is to follow the free feed for a few weeks 
 - Schema: FAQPage for the five questions. Do not add AggregateRating or Review schema without verified third-party data.
 - The page already earns 869 clicks in 90 days, so do not change the URL or the H1 phrase.
 
-**What was removed**
-- The performance table, the stats strip and the "full record" section are gone because the performance page is being retired.
-- The old claim of "1000+ pips weekly with a 90% win rate" is not repeated anywhere in this copy.
+**What moved here**
+- The performance table, the Free/Paid toggle and the stats strip now live on this page. The old URL still redirects here, so no content is lost.
+- The old claim of "1000+ pips weekly with a 90% win rate" is not repeated. Support it with the table or leave it out.
 
 **Internal links to keep**
 /free-forex-signals, /forex-vip-signals, /gold-vip-signals, /indices-vip-signals, /vip-signal-performance, /pip-calculator, /lot-size-calculator, /blog/top-10-best-forex-signal-providers.
